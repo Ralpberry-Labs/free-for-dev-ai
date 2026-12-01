@@ -1,0 +1,6 @@
+title: "Free for Dev AI: Free Tiers and Credits for AI Developers (Model APIs, GPUs, Vector Databases, Hosting, Observability)"
+description: "Free for Dev AI: free tiers, credits and startup programs for AI developers: LLM APIs, free GPUs and notebooks, cloud credits, vector databases, hosting, LLM observability, AI gateways, auth and coding assistants, with stated limits and official links."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
