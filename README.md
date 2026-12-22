@@ -187,7 +187,7 @@ Several paid services above have open source editions you can run yourself at no
 | LLM tracing | [Langfuse](https://github.com/langfuse/langfuse), [Arize Phoenix](https://github.com/Arize-ai/phoenix), [Opik](https://github.com/comet-ml/opik) |
 | Vector database | [Qdrant](https://github.com/qdrant/qdrant), [Weaviate](https://github.com/weaviate/weaviate), [Milvus](https://github.com/milvus-io/milvus), [Chroma](https://github.com/chroma-core/chroma), [pgvector](https://github.com/pgvector/pgvector) |
 | Backend and auth | [Supabase](https://github.com/supabase/supabase) |
-| LLM gateway | [LiteLLM](https://github.com/BerriAI/litellm) |
+| LLM gateway | [ai-panel](https://github.com/ai-dashboad/ai-panel), [LiteLLM](https://github.com/BerriAI/litellm) |
 | Model serving | [Ollama](https://github.com/ollama/ollama), [vLLM](https://github.com/vllm-project/vllm), [llama.cpp](https://github.com/ggml-org/llama.cpp) |
 | Error tracking | [Sentry self-hosted](https://github.com/getsentry/self-hosted) |
 | Product analytics | [PostHog](https://github.com/PostHog/posthog) |
